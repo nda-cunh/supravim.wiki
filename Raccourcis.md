@@ -63,10 +63,10 @@
 | Action | Shortcut |
 |--------|----------|
 | Search file in project | `Space + f` |
-| Search occurrence in current file | `Space + s` |
 | Search occurrence in all files (grep) | `Space + g` |
 | Search buffer | `Space + b` |
-| Search ClipBoard save | `Space + C` |
+| Diagnostic Search | `Space + d` |
+| Search ClipBoard save | `Space + c` |
 | Search function | `Space + t` |
 | Search and execute target | `Space + F5` |
 | Open in new tab | `C + T` |
