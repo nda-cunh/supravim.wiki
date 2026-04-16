@@ -1,7 +1,7 @@
 ---
 title: Snippets
 ---
-# Documentation Snippets
+# Documentation Snippets - SupraVim
 
 Un snippet est un modèle de code réutilisable qui peut être inséré rapidement dans votre éditeur.
 
@@ -9,6 +9,10 @@ Voici comment configurer et créer vos propres snippets.
 
 Ajoutez vos snippets dans des fichiers JSON dans le dossier `~/.cache/supravim/snippets`.
 Chaque fichier peut contenir plusieurs snippets organisés par préfixe. Voici la structure de base d'un snippet :
+
+le fichier doit être avec ce format:
+
+language.json, par exemple 'c.json' pour les snippets en C, 'python.json' pour les snippets en Python, etc.
 
 ```json
 {
