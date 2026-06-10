@@ -1,7 +1,7 @@
 # ✨ Supravim
 ---
 
-**Supravim** is a modern wrapper around **Vim**, designed to simplify configuration, customization, and daily use. 
+**Supravim** is a modern wrapper around **Vim**, designed to simplify configuration, customization, and daily use.
 You can use it directly from the terminal, through its **integrated GUI**, or by editing your `~/.vimrc`.
 
 ---
@@ -9,19 +9,55 @@ You can use it directly from the terminal, through its **integrated GUI**, or by
 # ⚡ Commands
 ---
 
-Main command: `supravim` 
+Main command: `supravim`
 
-- ▶️ `supravim` : Open Vim with default options 
-- 📊 `supravim --status` : Show enabled/disabled options 
-- 🎨 `supravim --theme <theme>` : Change the Supravim theme 
-- ✅ `supravim --enable <option>` : Enable an option 
-- ❌ `supravim --disable <option>` : Disable an option 
+| Commande | Description |
+|----------|-------------|
+| `supravim` | Open Vim with default options |
+| `supravim --version` / `-v` | Show the installed Supravim version |
+| `supravim --status` / `-s` | Show all options with their current values |
+| `supravim --theme <theme>` / `-t` | Change the Supravim theme |
+| `supravim --enable <option>` / `-e` | Enable a boolean option |
+| `supravim --disable <option>` / `-d` | Disable a boolean option |
+| `supravim --set <option>=<value>` / `-S` | Set the value of any option |
+| `supravim --reset <option>` / `-r` | Reset an option to its default value |
+
+---
 
 ### 🔌 Plugin Management
-- ➕ `supravim --add-plugin <github-url>` : Add a plugin 
-- ➖ `supravim --remove-plugin <plugin-name>` : Remove a plugin 
-- ✅ `supravim --enable-plugin <plugin-name>` : Temporarily enable a plugin 
-- ❌ `supravim --disable-plugin <plugin-name>` : Temporarily disable a plugin 
+
+| Commande | Description |
+|----------|-------------|
+| `supravim --add-plugin <url>` | Add a plugin (GitHub URL, `user/repo`, or local path) |
+| `supravim --remove-plugin <name>` | Remove a plugin |
+| `supravim --enable-plugin <name>` | Enable a plugin |
+| `supravim --disable-plugin <name>` | Disable a plugin |
+| `supravim --update-plugin <name>` | Update a specific plugin |
+| `supravim --update-plugin-all` | Update all unpinned plugins |
+| `supravim --list-plugin` | List all installed plugins |
+| `supravim --list-plugin --only-disabled` | List only disabled plugins |
+| `supravim --list-plugin --only-pinned` | List only pinned plugins |
+| `supravim --list-plugin --group <group>` | Filter list by group |
+
+#### 📌 Pinning (verrouiller un plugin sur un commit)
+
+Pinned plugins are **excluded from `--update-plugin-all`**, useful to freeze a working version.
+
+```bash
+supravim --pin-plugin <name>       # Pin to current commit
+supravim --unpin-plugin <name>     # Allow updates again
+```
+
+#### 🗂️ Groups (organiser ses plugins)
+
+Groups let you enable or disable sets of plugins in one command.
+
+```bash
+supravim --add-group <plugin>:<group>     # Add plugin to a group
+supravim --remove-group <plugin>:<group>  # Remove plugin from a group
+supravim --enable-group <group>           # Enable all plugins in a group
+supravim --disable-group <group>          # Disable all plugins in a group
+```
 
 ---
 
@@ -37,14 +73,15 @@ Accessible via **F12** in Supravim, right-click **Supravim Settings**, or throug
 # 🎨 Themes
 ---
 
-Default theme: `onedark` 
+Default theme: `onedark`
 
-Available themes: 
-**atom**, **catppuccin_mocha**, **kyotonight**, **rosepine**, **tokyostorm**, **catppuccin_frappe**, **dracula**, **molokai**, **rosepine_dawn**, **catppuccin_latte**, **gruvbox**, **onedark**, **rosepine_moon**, **catppuccin_macchiato**, **iceberg**, **onelight**, **tokyonight**
+Available themes:
+**atom**, **catppuccin_frappe**, **catppuccin_latte**, **catppuccin_macchiato**, **catppuccin_mocha**, **dracula**, **gruvbox**, **iceberg**, **kyotonight**, **molokai**, **onedark**, **pablo**, **rosepine**, **rosepine_dawn**, **rosepine_moon**, **tokyonight**, **tokyostorm**
 
-
-To apply a theme: 
-`supravim --theme <theme-name>` 
+To apply a theme:
+```bash
+supravim --theme <theme-name>
+```
 
 You can also add custom themes to `~/.vim/colors/`
 
@@ -53,40 +90,37 @@ You can also add custom themes to `~/.vim/colors/`
 # ⚙️ Options
 ---
 
-Check current options with: 
-`supravim --status` 
-To enable or disable options, use:
-`supravim --enable <option>` or `supravim --disable <option>`
-
----
-
-# 🛠️ Add LSP Servers
----
-
-To add a language server, just call: 
-`g:AddLspServer(name, ['cmd1', 'cmd2'], ['filetype1', 'filetype2'])` 
-
-example:
-```vim
-g:AddLspServer('ansible', ['ansible-language-server'], ['ansible', 'yaml.ansible'])
+Check current options with:
+```bash
+supravim --status
 ```
-The function handles execution internally; no need for `if executable` checks.
+
+Options are displayed in a hierarchical, colored view. To modify them:
+
+```bash
+supravim --enable <option>          # Set a boolean option to true
+supravim --disable <option>         # Set a boolean option to false
+supravim --set <option>=<value>     # Set any option to a specific value
+supravim --reset <option>           # Reset to default value
+```
+
+Example:
+```bash
+supravim --disable autobear
+supravim --enable ft_count_line
+```
 
 ---
 
 # 📄 Add lines to vimrc
 ---
 
-There is a special section at the end of `~/.vimrc` to add custom lines. 
-These lines are preserved across Supravim updates. 
+There is a special section at the end of `~/.vimrc` to add custom lines.
+These lines are **preserved across Supravim updates**.
 
-Example: 
+Example:
 ```vim
 #====================== YOUR CONFIG =======================
 set relativenumber
-#... other set options
+# ... other set options
 ```
-
-You can now use supravim --disable name
-
----

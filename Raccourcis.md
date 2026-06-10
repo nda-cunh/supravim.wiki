@@ -33,7 +33,9 @@
 | Redo | `Ctrl + R` |
 | Move line up | `Alt + Up` |
 | Move line down | `Alt + Down` |
-| Comment/Uncomment | `c-/` (works in visual mode) |
+| Toggle comment / uncomment | `Ctrl + /` (normal and visual mode) |
+| Force comment | `\` |
+| Force uncomment | `Ctrl + \` |
 | Search & Replace popup | `Ctrl + F` |
 
 ---

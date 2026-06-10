@@ -11,9 +11,11 @@ It allows you to install programs, plugins, and tools **directly in your HOME di
 
 Use **add** or **install**:
 
+```bash
 suprapack install <package1> <package2> <...>
 # Example:
 suprapack install lua vala-language-server
+```
 
 ![Suprapack Install Example](images/suprapack.png)
 
@@ -23,17 +25,21 @@ suprapack install lua vala-language-server
 
 Use **remove** or **uninstall**:
 
+```bash
 suprapack uninstall <package1> <package2> <...>
+```
 
 ---
 
 ### Other useful commands
 
-- **list** — List installed packages  
-- **search** — Search for a package  
-- **update** — Update the package list  
-- **list_files** — List installed files  
-- **info** — Show information about a package  
+| Commande | Description |
+|----------|-------------|
+| `suprapack list` | List installed packages |
+| `suprapack search <name>` | Search for a package |
+| `suprapack update` | Update the package list |
+| `suprapack list_files <name>` | List files installed by a package |
+| `suprapack info <name>` | Show information about a package |
 
 ---
 
@@ -94,21 +100,29 @@ This solves the common issue where `make rule` fails outside the Makefile direct
 
 Add the `$(ARGS)` variable in your Makefile:
 
+```makefile
 all:
     echo Hello $(ARGS)
+```
 
 Run with arguments:
 
+```bash
 supramake run -- <args>
+```
 
 From SupraVim, you can set arguments with:
 
+```vim
 :SetArgv 5 4 3 2 1
+```
 
 Or via the shell:
 
+```bash
 export ARGS="5 4 3 2 1"
 smake
+```
 
 ---
 
@@ -159,15 +173,19 @@ supravim --disable autobear
 
 SupraNorm is a code style checker for 42 school projects.
 
-- Disable with:
+- Disable permanently:
 
-supravim -d norme
+```bash
+supravim --disable norme
+```
 
 - Install via:
 
+```bash
 suprapack install plugin-norminette
+```
 
-- Temporarily disable for the current session with **F3**.
+- Temporarily disable for the current session with **Space + F3**.
 
 ---
 ## 🤖 Suprabrain (AI Chat for SupraVim)
@@ -183,8 +201,19 @@ Ask it for help, and it can:
 
 To install:
 
+```bash
 suprapack install suprabrain
+```
 
 ![Suprabrain Example](images/suprabrain.png)
+
+---
+
+## 🎮 Discord Rich Presence
+
+SupraVim peut afficher ton activité sur Discord en temps réel (fichier ouvert, langage, etc.).
+
+Cette fonctionnalité est optionnelle et compilée conditionnellement (`-DDISCORD_PRESENCE`).
+Elle est gérée par le **supravim-server** qui tourne en arrière-plan quand Vim est ouvert.
 
 ---
