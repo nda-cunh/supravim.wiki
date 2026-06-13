@@ -54,7 +54,7 @@ Cela améliore considérablement la productivité en permettant des recherches r
 >
 > `<ctrl> + t` open selected file in new tab page
 
-![image](images/FuzzyFile.png)
+![image](images/fuzzyFile.png)
 
 
 ### Rechercher dans les buffers vim (fichier ouvert)
