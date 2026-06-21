@@ -11,35 +11,35 @@ You can use it directly from the terminal, through its **integrated GUI**, or by
 
 Main command: `supravim`
 
-| Commande | Description |
-|----------|-------------|
-| `supravim` | Open Vim with default options |
-| `supravim --version` / `-v` | Show the installed Supravim version |
-| `supravim --status` / `-s` | Show all options with their current values |
-| `supravim --theme <theme>` / `-t` | Change the Supravim theme |
-| `supravim --enable <option>` / `-e` | Enable a boolean option |
-| `supravim --disable <option>` / `-d` | Disable a boolean option |
-| `supravim --set <option>=<value>` / `-S` | Set the value of any option |
-| `supravim --reset <option>` / `-r` | Reset an option to its default value |
+| Command | Description |
+|---------|-------------|
+| supravim | Open Vim with default options |
+| supravim --version / -v | Show the installed Supravim version |
+| supravim --status / -s | Show all options with their current values |
+| supravim --theme \<theme\> / -t | Change the Supravim theme |
+| supravim --enable \<option\> / -e | Enable a boolean option |
+| supravim --disable \<option\> / -d | Disable a boolean option |
+| supravim --set \<option\>=\<value\> / -S | Set the value of any option |
+| supravim --reset \<option\> / -r | Reset an option to its default value |
 
 ---
 
 ### 🔌 Plugin Management
 
-| Commande | Description |
-|----------|-------------|
-| `supravim --add-plugin <url>` | Add a plugin (GitHub URL, `user/repo`, or local path) |
-| `supravim --remove-plugin <name>` | Remove a plugin |
-| `supravim --enable-plugin <name>` | Enable a plugin |
-| `supravim --disable-plugin <name>` | Disable a plugin |
-| `supravim --update-plugin <name>` | Update a specific plugin |
-| `supravim --update-plugin-all` | Update all unpinned plugins |
-| `supravim --list-plugin` | List all installed plugins |
-| `supravim --list-plugin --only-disabled` | List only disabled plugins |
-| `supravim --list-plugin --only-pinned` | List only pinned plugins |
-| `supravim --list-plugin --group <group>` | Filter list by group |
+| Command | Description |
+|---------|-------------|
+| supravim --add-plugin \<url\> | Add a plugin (GitHub URL, user/repo, or local path) |
+| supravim --remove-plugin \<name\> | Remove a plugin |
+| supravim --enable-plugin \<name\> | Enable a plugin |
+| supravim --disable-plugin \<name\> | Disable a plugin |
+| supravim --update-plugin \<name\> | Update a specific plugin |
+| supravim --update-plugin-all | Update all unpinned plugins |
+| supravim --list-plugin | List all installed plugins |
+| supravim --list-plugin --only-disabled | List only disabled plugins |
+| supravim --list-plugin --only-pinned | List only pinned plugins |
+| supravim --list-plugin --group \<group\> | Filter list by group |
 
-#### 📌 Pinning (verrouiller un plugin sur un commit)
+#### 📌 Pinning (lock a plugin to a specific commit)
 
 Pinned plugins are **excluded from `--update-plugin-all`**, useful to freeze a working version.
 
@@ -48,7 +48,7 @@ supravim --pin-plugin <name>       # Pin to current commit
 supravim --unpin-plugin <name>     # Allow updates again
 ```
 
-#### 🗂️ Groups (organiser ses plugins)
+#### 🗂️ Groups (organize plugins into sets)
 
 Groups let you enable or disable sets of plugins in one command.
 
@@ -67,6 +67,8 @@ supravim --disable-group <group>          # Disable all plugins in a group
 Accessible via **F12** in Supravim, right-click **Supravim Settings**, or through your OS menu.
 
 ![image](images/menu.png)
+
+![supravim-gui](images/supravim-gui.png)
 
 ---
 

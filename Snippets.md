@@ -1,18 +1,21 @@
 ---
 title: Snippets
 ---
-# Documentation Snippets - SupraVim
+# Snippets — SupraVim
 
-Un snippet est un modèle de code réutilisable qui peut être inséré rapidement dans votre éditeur.
+A snippet is a reusable code template that can be inserted quickly in your editor.
 
-Voici comment configurer et créer vos propres snippets.
+## Adding custom snippets
 
-Ajoutez vos snippets dans des fichiers JSON dans le dossier `~/.config/supravim/snippets/`.
-Chaque fichier peut contenir plusieurs snippets organisés par préfixe. Voici la structure de base d'un snippet :
+Place your snippet files in:
 
-le fichier doit être avec ce format:
+```
+~/.config/supravim/snippets/
+```
 
-language.json, par exemple 'c.json' pour les snippets en C, 'python.json' pour les snippets en Python, etc.
+Each file should be named after the language it targets: `c.json`, `python.json`, etc.
+
+### Snippet format
 
 ```json
 {
@@ -28,10 +31,13 @@ language.json, par exemple 'c.json' pour les snippets en C, 'python.json' pour l
 }
 ```
 
+`$0` marks the final cursor position after the snippet is inserted. `$1`, `$2`, … are tab stops.
+
 ---
 
-## Exemples et Recettes
+## Examples
 
+### Class template
 
 ```json
 {
@@ -52,8 +58,11 @@ language.json, par exemple 'c.json' pour les snippets en C, 'python.json' pour l
 }
 ```
 
-### Insertion du nom du fichier
-Utilisez `$TM_FILENAME_BASE` pour récupérer le nom du fichier
+---
+
+### Insert the filename
+
+Use `$TM_FILENAME_BASE` to get the current filename without its extension:
 
 ```json
 {
@@ -64,8 +73,11 @@ Utilisez `$TM_FILENAME_BASE` pour récupérer le nom du fichier
 }
 ```
 
-### Manipulation du texte sélectionné (`$TM_SELECTED_TEXT`)
-Pratique pour entourer un élément existant
+---
+
+### Wrap selected text (`$TM_SELECTED_TEXT`)
+
+Useful for surrounding an existing selection:
 
 ```json
 {
@@ -76,10 +88,13 @@ Pratique pour entourer un élément existant
 }
 ```
 
-### Variables d'environnement via Vim Script
-Vous pouvez appeler n'importe quelle variable Vim ou environnement.
+---
 
-```
+### Environment variables via Vim script
+
+You can reference any Vim or environment variable:
+
+```json
 {
   "user": {
     "prefix": "username",
@@ -88,8 +103,11 @@ Vous pouvez appeler n'importe quelle variable Vim ou environnement.
 }
 ```
 
-### Génération dynamique via Python (UUID)
-Exemple d'appel système complexe pour générer un identifiant unique.
+---
+
+### Dynamic generation via Python (UUID)
+
+Example using a system call to generate a unique identifier:
 
 ```json
 {

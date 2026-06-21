@@ -1,73 +1,83 @@
-## Debug
+# 🔧 Tools
+
+## Debugger (GDB)
 ---------------
 
-Le débogage s'effectue avec CTRL-F5.
-N'oubliez pas de compiler avec les flags `-g` ou `-g3` pour obtenir des informations plus approfondies.
+Debugging is launched with **Ctrl + F5**.
 
-Si votre programme est lancé via un makefile, Vim ne trouvera pas votre exécutable, il faudra le fournir à gdb avec `file monexe`.
+Make sure to compile your program with the `-g` or `-g3` flag to get full debug information.
 
-Vous pouvez également quitter le mode avec Ctrl+Q tout comme le terminal.
+If your program is launched through a Makefile, Vim may not locate the binary automatically — point GDB to it with:
 
-**En résumé**
+```
+file path/to/your/executable
+```
 
-- Compiler avec -g
-- Faites Ctrl+F5 pour lancer le debugger
-- entrer la commande **file chemin/de/votre/executable**
-  par exemple **file ../a.out**
-- Et c'est tout ! Bon deboguage 
+You can also exit debug mode with **Ctrl + Q**, just like the terminal.
+
+**Quick summary:**
+
+1. Compile with `-g`
+2. Press `Ctrl + F5` to launch the debugger
+3. Run `file path/to/your/executable` (e.g. `file ../a.out`)
+4. That's it — happy debugging!
 
 ![image](images/gdb.png)
+
+---
 
 ## Terminal
 ---------------
 
-Accessible avec: **`<Shift + t>`**
+Open with: **Shift + T**
 
-Pour lire l'historique repasser en mode normal (**`<Echap>`**), pour réecrire dedans repasser en mode insert (**`i`**)
+To scroll through history, switch to normal mode (**Escape**). To type again, switch back to insert mode (**i**).
 
-**`<Ctrl + Q>`** ou la commande **`q`** pour le fermer
+**Ctrl + Q** or the command **q** to close the terminal.
 
-Les regles **`run run2 run3`** de votre makefile sont executable dans le terminal, avec les touches **F5**, **F6**, **F7**
+The **run**, **run2**, and **run3** rules from your Makefile can be triggered directly with **F5**, **F6**, **F7**.
 
 ![image](images/terminal.png)
 
+---
 
 ## FuzzySearch
 ---------------
 
-La recherche avec Fuzzy est un outil puissant qui permet de naviguer et de rechercher rapidement dans leurs fichiers, buffers et commandes Vim.
-Cela améliore considérablement la productivité en permettant des recherches rapides et précises.
+FuzzySearch is a powerful tool for navigating and searching through your files, buffers, and Vim commands — drastically improving productivity with fast, fuzzy-matched results.
 
-### Rechercher une occurence dans tout les fichiers (grep)
+### Search for an occurrence across all files (grep)
 
-`<Ctrl> + f`   ou   `<Space> + g` (grep)
+Ctrl + F  or  Space + g
 
 ![image](images/FuzzyGrep.png)
 
-### Rechercher un fichier dans le project
+---
 
-`<Space> + f` (files)
+### Search for a file in the project
 
-> `<ctrl> + s` open selected file in horizontal spliting
->
-> `<ctrl> + v` open selected file in vertical spliting
->
-> `<ctrl> + t` open selected file in new tab page
+Space + f
+
+> Ctrl + S — open selected file in a horizontal split  
+> Ctrl + V — open selected file in a vertical split  
+> Ctrl + T — open selected file in a new tab
 
 ![image](images/fuzzyFile.png)
 
+---
 
-### Rechercher dans les buffers vim (fichier ouvert)
+### Search open buffers
 
-`<Space> + b` (buffer)
-ou
-`<Space><Space>`
+Space + b  
+or  
+Space + Space
 
-### Executer une target (supramake)
+---
 
-`<Space> + <F5>`
+### Run a build target (supramake)
 
-Avec FuzzyMake il est possible d'executer une regle ou target fournis par supramake
-par exemple un Makefile ou un meson.build 
+Space + F5
+
+FuzzyMake lets you pick and execute any rule or target exposed by supramake — from a Makefile, meson.build, etc.
 
 ![image](images/fuzzyMake.png)

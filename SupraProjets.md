@@ -33,13 +33,13 @@ suprapack uninstall <package1> <package2> <...>
 
 ### Other useful commands
 
-| Commande | Description |
-|----------|-------------|
-| `suprapack list` | List installed packages |
-| `suprapack search <name>` | Search for a package |
-| `suprapack update` | Update the package list |
-| `suprapack list_files <name>` | List files installed by a package |
-| `suprapack info <name>` | Show information about a package |
+| Command | Description |
+|---------|-------------|
+| suprapack list | List installed packages |
+| suprapack search \<name\> | Search for a package |
+| suprapack update | Update the package list |
+| suprapack list_files \<name\> | List files installed by a package |
+| suprapack info \<name\> | Show information about a package |
 
 ---
 
@@ -52,7 +52,7 @@ suprapack uninstall <package1> <package2> <...>
 - **F5** → `supramake run`
 - **F6** → `supramake run2`
 - **F7** → `supramake run3`
-- **<space>+F5** → Open FuzzyMake to list and select build rules/targets to execute interactively
+- **Space + F5** → Open FuzzyMake to list and select build rules/targets interactively
 
 ### Supported build systems and autodetection
 
@@ -148,7 +148,7 @@ smake
 
 Suprabear is a lightning-fast generator for `compile_commands.json` files, essential for language servers and code analysis tools.
 
-### What is **compile_commands.json** ?
+### What is compile_commands.json?
 
 This file provides detailed information about how each translation unit (source file) in a project is compiled. It includes compiler flags, include paths, and macros, allowing tools like language servers (LSPs) and code analyzers to accurately parse and understand your codebase.
 
@@ -159,8 +159,6 @@ This file provides detailed information about how each translation unit (source 
 - Much faster than compiledb and bear  
 
 ### Enable or disable autobear
-
-You can easily toggle the `autobear` feature in SupraVim:
 
 ```bash
 supravim --enable autobear
@@ -188,10 +186,11 @@ suprapack install plugin-norminette
 - Temporarily disable for the current session with **Space + F3**.
 
 ---
+
 ## 🤖 Suprabrain (AI Chat for SupraVim)
 
-Suprabrain is an AI assistant for SupraVim.  
-Ask it for help, and it can:
+Suprabrain is an AI assistant built into SupraVim.  
+It can:
 
 - Provide information about SupraVim  
 - Install programs or plugins  
@@ -199,7 +198,7 @@ Ask it for help, and it can:
 - Enable or disable options  
 - Answer your questions  
 
-To install:
+Install it with:
 
 ```bash
 suprapack install suprabrain
@@ -211,9 +210,7 @@ suprapack install suprabrain
 
 ## 🎮 Discord Rich Presence
 
-SupraVim peut afficher ton activité sur Discord en temps réel (fichier ouvert, langage, etc.).
+SupraVim can display your current activity on Discord in real time (open file, language, etc.).
 
-Cette fonctionnalité est optionnelle et compilée conditionnellement (`-DDISCORD_PRESENCE`).
-Elle est gérée par le **supravim-server** qui tourne en arrière-plan quand Vim est ouvert.
-
----
+This feature is optional and conditionally compiled (`-DDISCORD_PRESENCE`).  
+It is managed by **supravim-server**, which runs in the background while Vim is open.

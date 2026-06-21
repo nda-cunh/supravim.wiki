@@ -1,12 +1,12 @@
 **[Home](home)**
 
-- [Customisation & Plugin](Customisation)
+- [Customization & Plugins](Customisation)
 - [LSP](LSP)
 - [SupraTree & SupraWater](Modules)
-- [Outils](Outils)
-- [Raccourcis](Raccourcis)
+- [Tools](Outils)
+- [Shortcuts](Raccourcis)
 - [Snippets](Snippets)
-- [SupraProjets](SupraProjets)
+- [SupraProjects](SupraProjets)
 - [Tips](Tips)
 - [Games](Games)
 - [Mac Os](Mac-Os)

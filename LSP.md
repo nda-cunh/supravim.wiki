@@ -96,12 +96,12 @@ The filename can be anything ending in `.json`. User files take priority over sy
 
 | Field | Required | Description |
 |-------|----------|-------------|
-| `name` | yes | Unique name for this server |
-| `command` | yes | Command and arguments, separated by commas |
-| `allowed` | yes | Comma-separated list of filetypes this server handles |
-| `test_command` | no | Command run to verify the server actually works |
-| `command_help` | no | Install command shown in the notification popup |
-| `priority` | no | Higher value = tried first when multiple servers match (default `0`) |
+| name | yes | Unique name for this server |
+| command | yes | Command and arguments, separated by commas |
+| allowed | yes | Comma-separated list of filetypes this server handles |
+| test_command | no | Command run to verify the server actually works |
+| command_help | no | Install command shown in the notification popup |
+| priority | no | Higher value = tried first when multiple servers match (default 0) |
 
 **Example — Ansible LSP:**
 
@@ -121,11 +121,11 @@ The filename can be anything ending in `.json`. User files take priority over sy
 
 | Action | Shortcut |
 |--------|----------|
-| Go to definition | `Ctrl + Up` |
-| Go back | `Ctrl + Down` |
-| Hover documentation | `Ctrl + Space` |
-| Rename symbol | `F2` |
-| Diagnostics | `Space + d` |
+| Go to definition | Ctrl + Up |
+| Go back | Ctrl + Down |
+| Hover documentation | Ctrl + Space |
+| Rename symbol | F2 |
+| Diagnostics | Space + d |
 
 ---
 
