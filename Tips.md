@@ -76,6 +76,15 @@ SupraVim ships with built-in snippets to speed up coding:
 
 ---
 
+## Auto-close brackets
+------------------
+
+SupraVim automatically closes brackets, quotes, and parentheses as you type.
+
+![autoclose](images/autoclose.gif)
+
+---
+
 ## Function info
 ------------------
 
@@ -102,6 +111,8 @@ SupraVim supports multiple comment styles — just prefix your comment according
 ------------------
 
 Record a macro with `q` to replay a sequence of keystrokes.
+
+![macro](images/macro.gif)
 
 Example — a macro that wraps the word under the cursor with `std::cout <<` and `<< std::endl`:
 

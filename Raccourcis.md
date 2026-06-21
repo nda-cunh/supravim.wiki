@@ -68,7 +68,7 @@
 | Search occurrence in all files (grep) | Space + g |
 | Search buffer | Space + b |
 | Diagnostic Search | Space + d |
-| Search ClipBoard save | Space + c |
+| Search ClipBoard history | Space + c |
 | Search function | Space + t |
 | Search and execute target | Space + F5 |
 | Open in new tab | Ctrl + T |

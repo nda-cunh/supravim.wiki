@@ -13,7 +13,7 @@ Both use a **staging model**: edits are previewed first, and only written to dis
 
 Toggle with `Ctrl + G`. The tree opens on the left by default when Supravim starts.
 
-![SupraTree](https://github.com/user-attachments/assets/3d1aa347-4f21-4c64-bf3d-082662a9595c)
+![SupraTree](images/supratree.png)
 
 ### Navigation
 
@@ -65,6 +65,8 @@ imap <F2> <Plug>(SupraTreeToggle)
 ## 🌊 SupraWater
 
 Press `-` from any buffer to open the current file's directory as an editable buffer.
+
+![SupraWater](images/suprawater.gif)
 
 ### Keybindings
 

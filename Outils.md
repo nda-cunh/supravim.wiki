@@ -41,14 +41,25 @@ The **run**, **run2**, and **run3** rules from your Makefile can be triggered di
 
 ---
 
+## SupraSearch
+
+ctrl + F
+
+simple search and replace like VSCode.
+
+![suprasearch](images/suprasearch.gif)
+
+
 ## FuzzySearch
 ---------------
 
 FuzzySearch is a powerful tool for navigating and searching through your files, buffers, and Vim commands — drastically improving productivity with fast, fuzzy-matched results.
 
+---
+
 ### Search for an occurrence across all files (grep)
 
-Ctrl + F  or  Space + g
+Space + g
 
 ![image](images/FuzzyGrep.png)
 
@@ -63,6 +74,14 @@ Space + f
 > Ctrl + T — open selected file in a new tab
 
 ![image](images/fuzzyFile.png)
+
+---
+
+### Search clipboard history
+
+Space + c
+
+![fuzzyclip](images/fuzzyclip.png)
 
 ---
 

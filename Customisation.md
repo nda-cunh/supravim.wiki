@@ -68,7 +68,7 @@ Accessible via **F12** in Supravim, right-click **Supravim Settings**, or throug
 
 ![image](images/menu.png)
 
-![supravim-gui](images/supravim-gui.png)
+![supravim-gui](images/gui.png)
 
 ---
 

@@ -117,6 +117,8 @@ The filename can be anything ending in `.json`. User files take priority over sy
 
 ---
 
+![vala-support](images/vala-support.gif)
+
 ## LSP shortcuts
 
 | Action | Shortcut |
