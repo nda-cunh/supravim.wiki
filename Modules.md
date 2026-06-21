@@ -13,7 +13,7 @@ Both use a **staging model**: edits are previewed first, and only written to dis
 
 Toggle with `Ctrl + G`. The tree opens on the left by default when Supravim starts.
 
-![SupraTree](images/supratree.png)
+![SupraTree](images/supratree.gif)
 
 ### Navigation
 

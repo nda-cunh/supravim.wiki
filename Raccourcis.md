@@ -60,7 +60,7 @@
 
 ---
 
-## 🔍 FuzzySearch & Related Tools
+## 🔍 FuzzySearch
 
 | Action | Shortcut |
 |--------|----------|
@@ -68,9 +68,41 @@
 | Search occurrence in all files (grep) | Space + g |
 | Search buffer | Space + b |
 | Diagnostic Search | Space + d |
-| Search ClipBoard history | Space + c |
+| Search clipboard history | Space + c |
 | Search function | Space + t |
 | Search and execute target | Space + F5 |
 | Open in new tab | Ctrl + T |
 | Open in horizontal split | Ctrl + S |
 | Open in vertical split | Ctrl + V |
+
+### Search file in project
+
+Shortcut: Space + F
+
+![fuzzyFile](images/fuzzyFile.png)
+
+### Search occurrence in all files (grep)
+
+Shortcut: Space + G
+
+![FuzzyGrep](images/FuzzyGrep.png)
+
+### Search clipboard history
+
+Shortcut: Space + C
+
+![fuzzyclip](images/fuzzyclip.png)
+
+### Search and execute target (FuzzyMake)
+
+Shortcut: Space + F5
+
+![fuzzyMake](images/fuzzyMake.png)
+
+## SupraSearch
+
+Shortcut: Ctrl + F
+
+Simple search and replace, similar to VSCode's find bar.
+
+![suprasearch](images/suprasearch.gif)
