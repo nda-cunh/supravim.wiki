@@ -64,12 +64,12 @@
 
 | Action | Shortcut |
 |--------|----------|
-| Search file in project | Space + f |
-| Search occurrence in all files (grep) | Space + g |
-| Search buffer | Space + b |
-| Diagnostic Search | Space + d |
-| Search clipboard history | Space + c |
-| Search function | Space + t |
+| Search file in project | Space + ff |
+| Search occurrence in all files (grep) | Space + fg |
+| Search buffer | Space + fb |
+| Diagnostic Search | Space + fd |
+| Search clipboard history | Space + fc |
+| Search function | Space + ft |
 | Search and execute target | Space + F5 |
 | Open in new tab | Ctrl + T |
 | Open in horizontal split | Ctrl + S |
@@ -77,31 +77,31 @@
 
 ### Search file in project
 
-Shortcut: Space + F
+Shortcut: Space + ff
 
 ![fuzzyFile](images/fuzzyFile.png)
 
 ### Search occurrence in all files (grep)
 
-Shortcut: Space + G
+Shortcut: Space + fg
 
 ![FuzzyGrep](images/FuzzyGrep.png)
 
 ### Search clipboard history
 
-Shortcut: Space + C
+Shortcut: Space + fc
 
 ![fuzzyclip](images/fuzzyclip.png)
 
 ### Search and execute target (FuzzyMake)
 
-Shortcut: Space + F5
+Shortcut: Space + f + F5
 
 ![fuzzyMake](images/fuzzyMake.png)
 
 ## SupraSearch
 
-Shortcut: Ctrl + F
+Shortcut: Ctrl + ff
 
 Simple search and replace, similar to VSCode's find bar.
 
