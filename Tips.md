@@ -66,8 +66,9 @@ SupraVim ships with built-in snippets to speed up coding:
 
 > `makefile_c` — Makefile for a C project  
 > `makefile_cpp` — Makefile for a C++ project  
-> `main` — C program skeleton  
-> `mainh` — C program skeleton with header  
+> `mainn` — C program skeleton, `main(int ac, char *av[])`  
+> `mainv` — C program skeleton, `main(void)`  
+> `mainh` — `main(int ac, char **av)` with the usual `#include`s  
 > `loop` — for loop  
 > `if` — if statement  
 > `elif` — if/else statement  

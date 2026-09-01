@@ -9,7 +9,7 @@ Install one from: https://www.nerdfonts.com/font-downloads
 Or via suprapack, for example:
 
 ```bash
-suprapack add Ubuntu-ttf
+suprapack add ubuntu-nerdfont-fonts
 ```
 
 After installing the font, set it as your terminal's default font and restart your terminal.

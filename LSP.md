@@ -40,7 +40,7 @@ If none is found, a notification lets you install one with a single click.
 | **Vim script** | vim-language-server |
 | **SQL** | sql-language-server |
 | **Terraform / HCL** | terraform-ls |
-| **Docker** | dockerfile-language-server |
+| **Docker** | docker-langserver |
 | **Ansible** | ansible-language-server |
 | **Tailwind CSS** | tailwindcss-language-server |
 | **Jinja2** | jinja-lsp |
@@ -127,7 +127,7 @@ The filename can be anything ending in `.json`. User files take priority over sy
 | Go back | Ctrl + Down |
 | Hover documentation | Ctrl + Space |
 | Rename symbol | F2 |
-| Diagnostics | Space + d |
+| Diagnostics | Space + fd |
 
 ---
 

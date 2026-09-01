@@ -26,7 +26,7 @@ Toggle with `Ctrl + G`. The tree opens on the left by default when Supravim star
 | - / Backspace | Go up to parent directory |
 | P | Jump to parent folder |
 | { / } | Previous / next sibling |
-| J / K | First / last child |
+| J / K | Last / first child |
 
 ### Editing the tree
 
@@ -50,7 +50,7 @@ Changes are color-highlighted before you save — so you can review renames and 
 | g:supratree_open_on_startup | true | Open tree on Vim launch |
 | g:supratree_position | 'left' | 'left' or 'right' |
 | g:supratree_width | 26 | Tree window width |
-| g:supratree_show_hidden | true | Show hidden files |
+| g:supratree_show_hidden | false | Show hidden files |
 | g:supratree_sync_with_cd | true | Follow Vim's working directory |
 
 ### Custom toggle key
@@ -74,7 +74,7 @@ Press `-` from any buffer to open the current file's directory as an editable bu
 |-----|--------|
 | Enter / double-click | Open file or directory |
 | Ctrl + T | Open in new tab |
-| Leader + H | Open in horizontal split |
+| Leader + S | Open in horizontal split |
 | Leader + V | Open in vertical split |
 | Ctrl + P | Preview file |
 | - / Backspace | Parent directory |

@@ -37,7 +37,8 @@ suprapack uninstall <package1> <package2> <...>
 |---------|-------------|
 | suprapack list | List installed packages |
 | suprapack search \<name\> | Search for a package |
-| suprapack update | Update the package list |
+| suprapack update | Update all installed packages |
+| suprapack update \<name\> | Update a single package |
 | suprapack list_files \<name\> | List files installed by a package |
 | suprapack info \<name\> | Show information about a package |
 
@@ -49,10 +50,13 @@ suprapack uninstall <package1> <package2> <...>
 
 ### Default keybindings in SupraVim
 
-- **F5** → `supramake run`
-- **F6** → `supramake run2`
-- **F7** → `supramake run3`
-- **Space + F5** → Open FuzzyMake to list and select build rules/targets interactively
+**F5**, **F6** and **F7** are *slots*. Each slot remembers its own rule or shell command, per project — so `F5` on one project can run `make run` and on another `cargo test`.
+
+- **F5** / **F6** / **F7** → replay the rule or command stored in that slot
+- **Space + F5** / **Space + F6** / **Space + F7** → open the SupraMake panel on that slot, to pick a rule, set its arguments, or type a free command
+- **Space + f + F5** → FuzzyMake, a fuzzy list of the slots and their exact command line
+
+A slot starts out empty: the first time you press **F5** the panel opens so you can choose what it runs. Inside the panel, **Ctrl + S** opens the slot manager (pick, rename, create or delete a slot).
 
 ### Supported build systems and autodetection
 
@@ -62,14 +66,15 @@ Supramake supports:
 - **meson.build**  
 - **CMakeLists.txt** (CMake)  
 - **build.ninja** (Ninja)  
+- **Taskfile**  
 
-For projects **without a build system**, supramake can autodetect source files in languages such as C, C++, Vala, Python, Rust, and Bash, and provides default `run` and `run2` targets to build and execute your programs.
+For projects **without a build system**, supramake can autodetect source files in C, C++, Vala, Python, Rust, Shell and Assembly, and provides default `run` and `run2` targets to build and execute your programs.
 
 ### How supramake works
 
 If your project contains a recognized build system, supramake will automatically find it regardless of your current directory in the project and execute the specified rule or target.
 
-For example, pressing **F5** will run the `run` target or rule.
+For example, a slot set to the `run` rule will run it from anywhere in the project.
 
 You can also manually run any rule or target:
 
@@ -126,24 +131,6 @@ smake
 
 ---
 
-### Supported build systems
-
-**Supported project build files:**
-
-- Makefile
-- meson.build
-
-**Supported languages without a build file:**
-
-- C
-- C++
-- Vala
-- Python
-- Rust
-- Bash
-
----
-
 ## 🐻 Suprabear — Fast compile_commands.json Generator
 
 Suprabear is a lightning-fast generator for `compile_commands.json` files, essential for language servers and code analysis tools.
@@ -174,7 +161,7 @@ SupraNorm is a code style checker for 42 school projects.
 - Disable permanently:
 
 ```bash
-supravim --disable norme
+supravim --disable norminette
 ```
 
 - Install via:

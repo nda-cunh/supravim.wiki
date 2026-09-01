@@ -75,10 +75,10 @@ Accessible via **F12** in Supravim, right-click **Supravim Settings**, or throug
 # 🎨 Themes
 ---
 
-Default theme: `onedark`
+Default theme: `supradeep`
 
 Available themes:
-**atom**, **catppuccin_frappe**, **catppuccin_latte**, **catppuccin_macchiato**, **catppuccin_mocha**, **dracula**, **gruvbox**, **iceberg**, **kyotonight**, **molokai**, **onedark**, **pablo**, **rosepine**, **rosepine_dawn**, **rosepine_moon**, **tokyonight**, **tokyostorm**
+**atom**, **catppuccin_frappe**, **catppuccin_latte**, **catppuccin_macchiato**, **catppuccin_mocha**, **dracula**, **gruvbox**, **iceberg**, **kyotonight**, **onedark**, **rosepine**, **rosepine_dawn**, **rosepine_moon**, **supracool**, **supradark**, **supradeep**, **supraevening**, **supralight**, **supraonedark**, **suprawarm**, **suprawarmer**, **tokyonight**, **tokyostorm**, **vscode**
 
 To apply a theme:
 ```bash

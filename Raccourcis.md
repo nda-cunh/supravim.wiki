@@ -13,7 +13,7 @@
 | Save current window | Ctrl + S |
 | Save ALL | :wall or :wa |
 | Quit ALL | :qall or :qa |
-| Open terminal | Shift + T |
+| Open terminal | Ctrl + T |
 | Move between tabs | Ctrl + Arrow |
 | Move between windows | Shift + Arrow |
 | Toggle file tree (SupraTree) | Ctrl + G |
@@ -46,7 +46,8 @@
 |--------|----------|
 | HEADER 42 | F1 |
 | Rename symbols | F2 |
-| Compilation | F5, F6, F7 or Space + F5 |
+| Compilation | F5, F6, F7 |
+| Open the SupraMake panel | Space + F5, Space + F6, Space + F7 |
 | Debugger (GDB) | Ctrl + F5 |
 
 ---
@@ -70,7 +71,7 @@
 | Diagnostic Search | Space + fd |
 | Search clipboard history | Space + fc |
 | Search function | Space + ft |
-| Search and execute target | Space + F5 |
+| Search and execute target | Space + f + F5 |
 | Open in new tab | Ctrl + T |
 | Open in horizontal split | Ctrl + S |
 | Open in vertical split | Ctrl + V |
@@ -101,7 +102,7 @@ Shortcut: Space + f + F5
 
 ## SupraSearch
 
-Shortcut: Ctrl + ff
+Shortcut: Ctrl + F
 
 Simple search and replace, similar to VSCode's find bar.
 
