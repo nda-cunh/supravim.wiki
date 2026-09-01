@@ -4,6 +4,7 @@
 - [LSP](LSP)
 - [SupraTree & SupraWater](Modules)
 - [Tools](Outils)
+- [SupraMake](SupraMake)
 - [Shortcuts](Raccourcis)
 - [Snippets](Snippets)
 - [SupraProjects](SupraProjets)

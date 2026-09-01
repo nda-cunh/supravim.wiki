@@ -46,88 +46,21 @@ suprapack uninstall <package1> <package2> <...>
 
 ## 🛠 Supramake — Project Compilation in SupraVim
 
-**supramake** is a powerful command used by SupraVim to compile your projects easily, with support for multiple build systems and intelligent autodetection.
+**supramake** is the build tool behind SupraVim's `F5` / `F6` / `F7`. It finds your
+build system on its own — Makefile, Meson, CMake, Ninja, Taskfile — and can also
+build a project that has no build file at all (C, C++, Vala, Python, Rust, Shell,
+Assembly).
 
-### Default keybindings in SupraVim
-
-**F5**, **F6** and **F7** are *slots*. Each slot remembers its own rule or shell command, per project — so `F5` on one project can run `make run` and on another `cargo test`.
-
-- **F5** / **F6** / **F7** → replay the rule or command stored in that slot
-- **Space + F5** / **Space + F6** / **Space + F7** → open the SupraMake panel on that slot, to pick a rule, set its arguments, or type a free command
-- **Space + f + F5** → FuzzyMake, a fuzzy list of the slots and their exact command line
-
-A slot starts out empty: the first time you press **F5** the panel opens so you can choose what it runs. Inside the panel, **Ctrl + S** opens the slot manager (pick, rename, create or delete a slot).
-
-### Supported build systems and autodetection
-
-Supramake supports:
-
-- **Makefile**  
-- **meson.build**  
-- **CMakeLists.txt** (CMake)  
-- **build.ninja** (Ninja)  
-- **Taskfile**  
-
-For projects **without a build system**, supramake can autodetect source files in C, C++, Vala, Python, Rust, Shell and Assembly, and provides default `run` and `run2` targets to build and execute your programs.
-
-### How supramake works
-
-If your project contains a recognized build system, supramake will automatically find it regardless of your current directory in the project and execute the specified rule or target.
-
-For example, a slot set to the `run` rule will run it from anywhere in the project.
-
-You can also manually run any rule or target:
-
-```vim
-:Make clean
-```
-
-### Using Supramake outside of SupraVim
-
-You can also use Supramake from your shell (alias `smake` available):
-
-Example Makefile:
-
-```makefile
-NAME=hello
-
-all:
-    gcc main.c -o $(NAME)
-
-run: all
-    ./$(NAME)
-```
-
-Supramake works like `make`, but it **automatically finds the nearest Makefile** and runs the given rule, no matter your current directory in the project.  
-This solves the common issue where `make rule` fails outside the Makefile directory.
-
-### Passing arguments to your program
-
-Add the `$(ARGS)` variable in your Makefile:
-
-```makefile
-all:
-    echo Hello $(ARGS)
-```
-
-Run with arguments:
+Used as a shell command it works like `make`, but **finds the nearest build file by
+itself**, no matter how deep you are in the project (alias `smake`):
 
 ```bash
-supramake run -- <args>
+supramake run
+supramake run -- 5 4 3 2 1
 ```
 
-From SupraVim, you can set arguments with:
-
-```vim
-:SetArgv 5 4 3 2 1
-```
-
-Or via the shell:
-
-```bash
-export ARGS="5 4 3 2 1"
-smake
-```
+👉 The full documentation — slots, the panel, FuzzyMake, quickfix and the CLI
+options — is on its own page: **[SupraMake](SupraMake)**.
 
 ---
 

@@ -5,6 +5,7 @@
 ### [🧠 - LSP](LSP)
 ### [🌳 - SupraTree & SupraWater](Modules)
 ### [🔧 - Tools](Outils)
+### [🛠 - SupraMake](SupraMake)
 ### [✂️ - Snippets](Snippets)
 ### [⌨️ - Shortcuts](Raccourcis)
 ### [🌐 - SupraProjects](SupraProjets)
