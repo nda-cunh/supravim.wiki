@@ -44,8 +44,6 @@
 
 | Action | Shortcut |
 |--------|----------|
-| HEADER 42 | F1 |
-| Rename symbols | F2 |
 | Compilation | F5, F6, F7 |
 | Open the SupraMake panel | Space + F5, Space + F6, Space + F7 |
 | Debugger (GDB) | Ctrl + F5 |
@@ -60,6 +58,16 @@
 | Toggle SupraNorm (Supravim/plugin-norminette) | Space + F3 |
 
 ---
+
+## LSP shortcuts
+
+| Action | Shortcut |
+|--------|----------|
+| Go to definition | Ctrl + Up |
+| Go back | Ctrl + Down |
+| Hover documentation | Ctrl + Space |
+| Rename symbol | F2 |
+| Diagnostics | Space + fd |
 
 ## 🔍 FuzzySearch
 
