@@ -3,11 +3,15 @@
 ## Debugger (GDB)
 ---------------
 
-Debugging is launched with **Ctrl + F5**.
+Debugging is launched with **Ctrl + F5**, from normal or insert mode. It runs on
+**C**, **C++** and **Vala** buffers — on anything else SupraVim just asks what you
+expect it to debug.
 
 Make sure to compile your program with the `-g` or `-g3` flag to get full debug information.
 
-If your program is launched through a Makefile, Vim may not locate the binary automatically — point GDB to it with:
+SupraVim closes SupraTree and starts `Termdebug`. When the project has **no
+Makefile**, it debugs `./a.out` directly. When there **is** a Makefile it cannot
+guess the binary name, so GDB starts without a program — point it at yours with:
 
 ```
 file path/to/your/executable
@@ -29,13 +33,37 @@ You can also exit debug mode with **Ctrl + Q**, just like the terminal.
 ## Terminal
 ---------------
 
-Open with: **Shift + T**
+SupraVim gives you several ways to open a shell:
+
+| Shortcut | Terminal |
+|----------|----------|
+| **Ctrl + T** | Horizontal split, 15 rows |
+| **Space + t + t** | SupraTerm — a floating popup terminal |
+| **Space + t + h** | Horizontal split |
+| **Space + t + v** | Vertical split |
+
+### Using it
 
 To scroll through history, switch to normal mode (**Escape**). To type again, switch back to insert mode (**i**).
 
-**Ctrl + Q** or the command **q** to close the terminal.
+**Ctrl + Q** closes the terminal (it sends `exit` to the shell).
 
-The **run**, **run2**, and **run3** rules from your Makefile can be triggered directly with **F5**, **F6**, **F7**.
+> In the **SupraTerm** popup, **Escape** and **Ctrl + Q** both close the popup right
+> away — there is no normal mode to fall back to.
+
+### Shortcuts inside the terminal
+
+| Key | Sends |
+|-----|-------|
+| **F5** / **F6** / **F7** | `supramake run` / `run2` / `run3` |
+| **Shift + Arrow** | Move to the neighbouring window |
+| **Escape** | Back to normal mode (to scroll, copy, …) |
+
+These are literal keystrokes typed into the shell, so they run the `run`, `run2`
+and `run3` rules of the project you are standing in.
+
+> Outside the terminal, **F5**, **F6** and **F7** are SupraMake *slots* and run
+> whatever you assigned them — see **[SupraMake](SupraMake)**.
 
 ![image](images/terminal.png)
 
