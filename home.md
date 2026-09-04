@@ -1,4 +1,4 @@
-![image](images/logo.png)
+![image](images/logo.svg)
 
 ### [🏠 - Home](home)
 ### [🛠️ - Customization & Plugins](Customisation)
